@@ -2,7 +2,7 @@
 - name : Git实用命令记录  
 - id : 86
 - date : 2018-07-14
-- link : 
+- link : https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/Git%E5%AE%9E%E7%94%A8%E5%91%BD%E4%BB%A4%E8%AE%B0%E5%BD%95(%E4%B8%80).md
 ---
 - name : Node.js实用技巧笔记  
 - id : 87
