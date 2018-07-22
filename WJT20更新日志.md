@@ -9,7 +9,7 @@
 - date : 2018-07-19
 - link : https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/Node.js%E5%AE%9E%E7%94%A8%E6%8A%80%E5%B7%A7%E7%AC%94%E8%AE%B0.md
 ---
-- name : Git实用命令记录  
+- name : 我的npm工厂(三)——cookie
 - id : 88
 - date : 2018-07-19
 - link : https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/%E6%88%91%E7%9A%84npm%E5%B7%A5%E5%8E%82(%E4%B8%89)%E2%80%94%E2%80%94cookie.md
