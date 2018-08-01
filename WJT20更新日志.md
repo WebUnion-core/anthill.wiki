@@ -1,4 +1,4 @@
-# JavaScript-D系列 #
+## JavaScript-D系列 ##
 
 - ID:21 > [JavaScript-D系列——数据类型](https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/JavaScript-D%E7%B3%BB%E5%88%97%E2%80%94%E2%80%94%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B.md)
 
