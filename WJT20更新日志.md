@@ -1,16 +1,5 @@
----
-- name : Git实用命令记录  
-- id : 86
-- date : 2018-07-14
-- link : https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/Git%E5%AE%9E%E7%94%A8%E5%91%BD%E4%BB%A4%E8%AE%B0%E5%BD%95(%E4%B8%80).md
----
-- name : Node.js实用技巧笔记  
-- id : 87
-- date : 2018-07-19
-- link : https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/Node.js%E5%AE%9E%E7%94%A8%E6%8A%80%E5%B7%A7%E7%AC%94%E8%AE%B0.md
----
-- name : 我的npm工厂(三)——cookie
-- id : 88
-- date : 2018-07-19
-- link : https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/%E6%88%91%E7%9A%84npm%E5%B7%A5%E5%8E%82(%E4%B8%89)%E2%80%94%E2%80%94cookie.md
----
+# JavaScript-D系列 #
+
+- ID:21 > [JavaScript-D系列——数据类型 : https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/JavaScript-D%E7%B3%BB%E5%88%97%E2%80%94%E2%80%94%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B.md](https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/JavaScript-D%E7%B3%BB%E5%88%97%E2%80%94%E2%80%94%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B.md)
+
+- ID:90 > [JavaScript-D系列——类型校验与转换 : https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/JavaScript-D%E7%B3%BB%E5%88%97%E2%80%94%E2%80%94%E7%B1%BB%E5%9E%8B%E6%A0%A1%E9%AA%8C%E4%B8%8E%E8%BD%AC%E6%8D%A2.md](https://github.com/WebUnion-core/doc-repositort/blob/master/WJT20/JavaScript-D%E7%B3%BB%E5%88%97%E2%80%94%E2%80%94%E7%B1%BB%E5%9E%8B%E6%A0%A1%E9%AA%8C%E4%B8%8E%E8%BD%AC%E6%8D%A2.md)
