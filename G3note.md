@@ -22,7 +22,7 @@
 ---- ----| recover?  
 ---- ----| [接口调用方法的封装]  
 
-| views/phone/newHome/list/view.jsx
+| views/phone/newHome/list/view.jsx : 添加路由
 
 | models  
 ----| [接口模块]  
