@@ -22,8 +22,7 @@
 ---- ----| recover?  
 ---- ----| [接口调用方法的封装]  
 
-| views/home.coffee
-----| 
+| views/phone/newHome/list/view.jsx
 
 | models  
 ----| [接口模块]  
