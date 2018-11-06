@@ -1,3 +1,4 @@
+```
 | views/phone/wjt20
 ----| [子页面]
 ---- ----| pageComp.js*
@@ -26,3 +27,4 @@
 
 | routers/phone/wjt20.js  
 ----| callback*  
+```
