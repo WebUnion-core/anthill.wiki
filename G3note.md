@@ -22,9 +22,12 @@
 ---- ----| recover?  
 ---- ----| [接口调用方法的封装]  
 
+| views/home.coffee
+----| 
+
 | models  
 ----| [接口模块]  
 
 | routers/phone/wjt20.js  
-----| callback*  
+----| callback* : type要设定为具体子页面名
 ```
