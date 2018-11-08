@@ -1,6 +1,10 @@
 ## git 冷技术 ##
 
-- 删除 github 分支: `git push origin :<BRANCH>`
+- 删除远程分支: `git push origin :<BRANCH>`
+
+- 版本回撤: `git reset --hard <VERSION_ID>`
+
+- 查看提交记录: `git log`
 
 ### git commit规范 ###
 
@@ -13,5 +17,7 @@
 7. chore：构建过程或辅助工具的变动
 8. send: 上传静态资源
 9. remove: 移除多余文件
+
+## 暂存URL ##
 
 https://blog.csdn.net/qq_25711251/article/details/72869682
