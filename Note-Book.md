@@ -1,4 +1,4 @@
-## git 冷技术 ##
+### git 冷技术 ###
 
 - 删除远程分支: `git push origin :<BRANCH>`
 
@@ -18,6 +18,6 @@
 8. send: 上传静态资源
 9. remove: 移除多余文件
 
-## 暂存URL ##
+### 暂存URL ###
 
 https://blog.csdn.net/qq_25711251/article/details/72869682
