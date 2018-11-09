@@ -43,7 +43,7 @@
 5. 自营厅营业员;
 6. 市公司运营人员;
 7. 分公司渠道运营管理(CMOP_BRANCH_MANAGER、CMOP_BRANCH_OPERATION);
-8. 市公司渠道运营支撑;
+8. 市公司渠道运营支撑(CMOP_CITY_OPERATION、CMOP_ONLINE);
 
 工单列表 : qryworkorderlist接口
 
