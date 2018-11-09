@@ -35,6 +35,7 @@
 详情页下发数据为空的，直接不展示，也不回填"--"
 
 涉及角色 :
+
 1. 渠道经理(CMOP_AREACHANNELADM);
 2. 店长(CMOP_SHOP_OWNER);
 3. 代理商;
