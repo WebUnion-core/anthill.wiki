@@ -39,7 +39,7 @@
 1. 渠道经理(CMOP_AREACHANNELADM);
 2. 店长(CMOP_SHOP_OWNER);
 3. 代理商;
-4. 代理商营业员;
+4. 代理商营业员(CMOP_AGENT_STAFF);
 5. 自营厅营业员;
 6. 市公司运营人员;
 7. 分公司渠道运营管理(CMOP_BRANCH_MANAGER、CMOP_BRANCH_OPERATION);
