@@ -42,8 +42,8 @@
 4. 代理商营业员(CMOP_AGENT_STAFF);
 5. 自营厅营业员(CMOP_STAFF);
 6. 市公司运营人员(CMOP_CITY_OPERATION);
-7. 分公司渠道运营管理(CMOP_BRANCH_MANAGER、CMOP_BRANCH_OPERATION);
-8. 市公司渠道运营支撑(CMOP_CITY_OPERATION、CMOP_ONLINE);
+7. 分公司渠道运营管理(CMOP_BRANCH_MANAGER);
+8. 市公司渠道运营支撑(CMOP_CITY_OPERATE_ADMIN);
 
 工单列表 : qryworkorderlist接口
 
