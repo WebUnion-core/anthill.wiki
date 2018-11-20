@@ -67,6 +67,6 @@ TODO:
 - [over]【工单创建】是否合格项默认为"是";
 - [over]【工单处理-详情】需要增加本环节超时时间【环节超时时间】，放在渠道名称下面;
 - [over]【工单处理-详情】工单休眠时间改为 休眠结束时间，休眠审批可修改。
-- []【工单处理】CMOP_BRANCH_MANAGER改为CMOP_AREA_OPERATION和CMOP_BRANCH_OPERATION
+- [over]【工单处理】CMOP_BRANCH_MANAGER改为CMOP_AREA_OPERATION和CMOP_BRANCH_OPERATION
 
 ```
