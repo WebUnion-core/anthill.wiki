@@ -71,6 +71,17 @@ TODO:
 
 TEST:
 
-
+<n0:process_code>qrymessagelist</n0:process_code>      <n0:verify_code/>      <n0:resp_time>20181129070459</n0:resp_time>      <n0:sequence>        <n0:resp_seq/>        <n0:operation_seq/>      </n0:sequence>      <n0:retinfo>        <n0:retcode>0</n0:retcode>        <n0:rettype>0</n0:rettype>        <n0:retmsg/>      </n0:retinfo>    </n0:response_head></v:Header><v:Body><n0:qrymessagelistresp>      <n0:crset/>    </n0:qrymessagelistresp></v:Body></v:Envelope>
+07:04:59.550 INFO  [[ACTIVE] ExecuteThread: '47' for queue: 'weblogic.kernel.Default (self-tuning)'][AppIntercepter]#postHandle 客户端返回明文: ---> [json response] {"response_body":{"qrymessagelistresp":{"crset":{"messagelist":[]}}},"response_head":{"menuid":"G3CQCMOP","process_code":"qrymessagelist","resp_time":"20181129072404550","retinfo":{"retcode":"0","retmsg":"请求成功","rettype":"0"},"sequence":{"operation_seq":"20181129070501","resp_seq":"20181129070501"},"token":"","verify_code":""}}
+<2018-11-29 ����07ʱ05��00�� CST> <Error> <HTTP> <BEA-101105> <[ServletContext@1071494661[app:CQChannelWeb module:app path:/CQChannelWeb spec-version:2.5]] error-page location: "/error/jsp/notFound.jsp" for the error-code: "404" does not exist. Serving the default error page.> 
+<2018-11-29 ����07ʱ05��00�� CST> <Error> <HTTP> <BEA-101020> <[ServletContext@1071494661[app:CQChannelWeb module:app path:/CQChannelWeb spec-version:2.5]] Servlet failed with Exception
+java.lang.IllegalStateException: strict servlet API: cannot call getOutputStream() after getWriter()
+	at weblogic.servlet.internal.ServletResponseImpl.getOutputStream(ServletResponseImpl.java:294)
+	at com.tacitknowledge.filters.gzipfilter.GZIPFilter.doFilterInternal(GZIPFilter.java:75)
+	at com.tacitknowledge.filters.GenericFilter.doFilter(GenericFilter.java:63)
+	at weblogic.servlet.internal.FilterChainImpl.doFilter(FilterChainImpl.java:60)
+	at weblogic.servlet.internal.WebAppServletContext$ServletInvocationAction.wrapRun(WebAppServletContext.java:3748)
+	Truncated. see log file for complete stacktrace
+> 
 
 ```
