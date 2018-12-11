@@ -33,7 +33,7 @@ qryscoreapprovelist中间层有问题。
 【Third_006_02】
 【propagandaMarksProgress】
 
-qrypropagandascore接口报错，未部署。
+[完成] qrypropagandascore
 
 - APP新增渠道经理供应商打分进度查询(供应商打分进度，渠道经理打分进度)-赵成川：
 
