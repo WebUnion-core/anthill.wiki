@@ -4,14 +4,15 @@
 【Third_006_06】
 【supplierScoreView】
 
-中间层阻塞
-
 - APP供应商打分审批[lanzhigui](供应商打分审批，打分审批)-王祖兵:
 
 【Third_006_05】
 【supplierGradeApprove】
 
-中间层阻塞
+- APP分公司宣传对供应商打分(分公司宣传打分)-王祖兵:
+
+【Third_006_04】
+【branchPropaGrade】
 
 - [完成]APP渠道经理对供应商打分[wuyunwei](对供应商打分，渠道经理打分)-王祖兵:
 
@@ -20,13 +21,6 @@
 
 [完成] qrymanagerscoresupplierlist
 [完成] managerscoresuppliersubm
-
-- APP分公司宣传对供应商打分(分公司宣传打分)-王祖兵:
-
-【Third_006_04】
-【branchPropaGrade】
-
-中间层阻塞
 
 - [完成]APP新增宣传管理打分进度查询[wuyunwei](宣传管理打分进度，渠道经理打分进度)-赵成川:
 
@@ -46,15 +40,13 @@
 [完成] managerscoresupplierdetail
 [完成] managerscorewarn，分公司管理角色，维度选渠道经理才可催办
 
-- 巡店增加签退签到功能-伍海波:
+- [完成]巡店增加签退签到功能-伍海波:
 
 【统一巡店】【巡店日志】【巡店日志table页】
 
-接口阻塞
-
-[未完成] qryvisitchannellist
-[未完成] savevisitwork
-[未完成] checkshopsign
-[未完成] checkshopout
+[完成] qryvisitchannellist
+[完成] savevisitwork
+[完成] checkshopsign
+[完成] checkshopout
 
 ```
