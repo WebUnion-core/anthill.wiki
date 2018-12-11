@@ -41,7 +41,7 @@
 [完成] managerscoresupplier
 [完成] managerscoresupplierdetail
 
-- 巡店增加签退签到功能()-伍海波:
+- 巡店增加签退签到功能-伍海波:
 
 【统一巡店】【巡店日志】【巡店日志table页】
 
