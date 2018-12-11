@@ -4,14 +4,10 @@
 【Third_006_06】
 【supplierScoreView】
 
-
-
 - APP供应商打分审批[lanzhigui](供应商打分审批，打分审批)-王祖兵:
 
 【Third_006_05】
 【supplierGradeApprove】
-
-
 
 - [完成]APP渠道经理对供应商打分[wuyunwei](对供应商打分，渠道经理打分)-王祖兵:
 
@@ -34,7 +30,8 @@
 【propagandaMarksProgress】
 
 [完成] qrypropagandascore
-[未完成] qrypropagandascoredetail 9999报错
+[完成] qrypropagandascoredetail
+[未完成] branchscorewarn，分公司管理才可催办 
 
 - [完成]APP新增渠道经理供应商打分进度查询[wuyunwei](供应商打分进度，渠道经理打分进度)-赵成川：
 
