@@ -4,15 +4,26 @@
 【Third_006_06】
 【supplierScoreView】
 
-- APP供应商打分审批[lanzhigui](供应商打分审批，打分审批)-王祖兵:
+[未完成] qrysupplierscorelist
+[未完成] scoreadjustsubm
+[未完成] qrymodifysupplierscore
+
+- [完成]APP供应商打分审批[lanzhigui](供应商打分审批，打分审批)-王祖兵:
 
 【Third_006_05】
 【supplierGradeApprove】
 
-- APP分公司宣传对供应商打分(分公司宣传打分)-王祖兵:
+[完成] qryscoreapprovelist
+[完成] scoreapprovesubm
+
+- APP分公司宣传对供应商打分[hwyangchenguang](分公司宣传打分)-王祖兵:
 
 【Third_006_04】
 【branchPropaGrade】
+
+[完成] qrybranchscoresupplierlist
+[未完成] branchscoresuppliersubm
+[未完成] qrybranchscoresupplierdetail
 
 - [完成]APP渠道经理对供应商打分[wuyunwei](对供应商打分，渠道经理打分)-王祖兵:
 
