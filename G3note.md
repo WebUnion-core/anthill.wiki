@@ -18,7 +18,8 @@ qryscoreapprovelist中间层有问题。
 【Third_006_03】
 【managerScore】
 
-[X] qrymanagerscoresupplierlist
+[完成] qrymanagerscoresupplierlist
+[完成] managerscoresuppliersubm
 
 - APP分公司宣传对供应商打分(分公司宣传打分)-王祖兵:
 
