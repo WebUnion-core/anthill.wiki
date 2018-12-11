@@ -1,19 +1,19 @@
 ```
-- APP供应商得分查看(供应商得分查看，供应商得分)-王祖兵:
+- APP供应商得分查看[lanzhigui](供应商得分查看，供应商得分)-王祖兵:
 
 【Third_006_06】
 【supplierScoreView】
 
-qrysupplierscorelist中间层有问题。
+qrysupplierscorelist 9999报错
 
-- APP供应商打分审批(供应商打分审批，打分审批)-王祖兵:
+- APP供应商打分审批[lanzhigui](供应商打分审批，打分审批)-王祖兵:
 
 【Third_006_05】
 【supplierGradeApprove】
 
-qryscoreapprovelist中间层有问题。
+qryscoreapprovelist 9999报错
 
-- APP渠道经理对供应商打分(对供应商打分，渠道经理打分)-王祖兵:
+- [完成]APP渠道经理对供应商打分[wuyunwei](对供应商打分，渠道经理打分)-王祖兵:
 
 【Third_006_03】
 【managerScore】
@@ -34,11 +34,13 @@ qryscoreapprovelist中间层有问题。
 【propagandaMarksProgress】
 
 [完成] qrypropagandascore
+[未完成] qrypropagandascoredetail 9999报错
 
-- APP新增渠道经理供应商打分进度查询(供应商打分进度，渠道经理打分进度)-赵成川：
+- [完成]APP新增渠道经理供应商打分进度查询[wuyunwei](供应商打分进度，渠道经理打分进度)-赵成川：
 
 【Third_006_01】
 【channelMarksProgress】
 
-managerscoresupplier接口报错，未部署。
+[完成] managerscoresupplier
+[完成] managerscoresupplierdetail
 ```
