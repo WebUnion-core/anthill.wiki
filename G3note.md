@@ -22,8 +22,6 @@
 【Third_006_04】
 【branchPropaGrade】
 
-无菜单入口
-
 - APP新增宣传管理打分进度查询[wuyunwei](宣传管理打分进度，渠道经理打分进度)-赵成川:
 
 【Third_006_02】
