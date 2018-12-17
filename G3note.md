@@ -79,4 +79,15 @@
 3. dealmyprocess(归档)
 4. generalprocesstodo(代办处理)
 
+- 新建流程
+
+模块名: createProcess
+
+菜单ID: undefined
+
+接口:
+1. qrygeneralprocess(列表)
+2. dealmyprocess(删除草稿)
+3. 
+
 ```
