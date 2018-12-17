@@ -63,3 +63,20 @@
 [完成] checkshopout
 
 ```
+
+```
+-6-
+
+- 流程处理
+
+模块名: processHandle
+
+菜单ID: undefined
+
+接口:
+1. qrygeneralprocess(列表)
+2. qrygeneralprocessflow(详情)
+3. dealmyprocess(归档)
+4. generalprocesstodo(代办处理)
+
+```
