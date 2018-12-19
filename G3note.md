@@ -86,10 +86,14 @@
 菜单ID: undefined
 
 接口:
+
 1. qrygeneralprocess(列表)
 2. dealmyprocess(删除草稿)
-3. 
+3. generalprocesssubmit(保存草稿、新建通用流程)
 
-分公司宣传打分、请假报备及审批、预警帮扶工单、工单创建、工单处理
+问题:
+
+1. qrygeneralprocess出参procstatus的作用？(流程处理才用到)
+2. 草稿编辑界面的下一步处理人处理逻辑如何？传参情况如何？
 
 ```
