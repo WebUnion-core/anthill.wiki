@@ -100,14 +100,9 @@
 5. 【草稿-编辑】填写"处理意见"(保存草稿流程需要)，【草稿-下一步】也需要填写"处理意见"，两者填写的内容需不需要同步，即【草稿-下一步】填写处理意见后点击提交返回【草稿-编辑】时，【草稿-编辑】的处理意见需不需要变为【草稿-下一步】一样？
 
 【本地养机】调整：
-1. qrylocalcheatphonedetail入参saletime格式为"YYYY-MM-DD"，与接口方确认；
-2. 高级筛选，短号和手机号做输入校验，长度小于等于11，不允许输入非数字。
 
-```
-
-```
-- 115 -
-
-1. qrylocalcheatphonedetail: 养机明细接口，saletime格式为YYYY-MM-DD，imeinum(串号)、phonenum(手机号)限制最大长度为11位数字
+1. qrylocalcheatphonedetail入参saletime格式为"YYYY-MM-DD"，与接口方确认;
+2. 高级筛选，短号和手机号做输入校验，长度小于等于11，不允许输入非数字;
+3. channelid全部改为orgid;
 
 ```
