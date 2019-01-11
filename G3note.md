@@ -112,3 +112,6 @@
 自定义业务销量 分页 -> 下拉分页
 自定义业务销量 点击排序后置于第三列
 ```
+
+qrylocalcheatphonedetail
+
