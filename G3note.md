@@ -113,5 +113,12 @@
 自定义业务销量 点击排序后置于第三列
 ```
 
+本地养机核查【wuyunwei -> 预警管理 -> 本地养机核查】：
+
+qrylocalcheatphone -> 201809
 qrylocalcheatphonedetail
 
+日常问题：
+
+querymyproblemlist -> 附件待确认
+myproblemlistinfo -> 附件待确认
