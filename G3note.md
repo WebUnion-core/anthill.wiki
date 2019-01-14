@@ -116,9 +116,12 @@
 本地养机核查【wuyunwei -> 预警管理 -> 本地养机核查】：
 
 qrylocalcheatphone -> 201809
-qrylocalcheatphonedetail
 
-日常问题：
+日常问题【wuyunwei -> 统一支撑 -> 经验分享 -> 日常问题】：
 
 querymyproblemlist -> 附件待确认
 myproblemlistinfo -> 附件待确认
+
+巡店日志统计【hwyangchenguang -> 统一巡店 -> 巡店日志统计】：
+
+城一 -> 文俊
