@@ -116,7 +116,7 @@
 ```
 本地养机核查【wuyunwei -> 预警管理 -> 本地养机核查】：
 
-日常问题【hwxiangjun(店长) -> hwyanglongxiang(代理商) -> wuyunwei(渠道经理) -> 统一支撑 -> 经验分享 -> 日常问题】：
+日常问题【hwyanglongxiang(代理商) -> wuyunwei(渠道经理) -> hwyangchenguang(分公司) -> 统一支撑 -> 经验分享 -> 日常问题】：
 
 巡店日志统计【hwyangchenguang(分公司), hwlvtaoliln(区域), hwlirunwei(市公司) -> 统一巡店 -> 巡店日志统计】：
 
