@@ -89,3 +89,71 @@ return ReactElement(
   props,
 );
 ```
+
+### ReactBaseClasses ###
+
+首先定位到react/packages/react/src/ReactBaseClasses.js文件，这个部分的代码与组件相关，该文件包含两个基本组件，分别为 Component 及 PureComponent。
+
+首先是 Component 的内容:
+
+```js
+/**
+ * Base class helpers for the updating state of a component.
+ */
+function Component(props, context, updater) {
+  this.props = props;
+  this.context = context;
+  // If a component has string refs, we will assign a different object later.
+  this.refs = emptyObject;
+  // We initialize the default updater but the real one gets injected by the
+  // renderer.
+  this.updater = updater || ReactNoopUpdateQueue;
+}
+
+Component.prototype.isReactComponent = {};
+
+Component.prototype.setState = function(partialState, callback) {
+  invariant(
+    typeof partialState === 'object' ||
+      typeof partialState === 'function' ||
+      partialState == null,
+    'setState(...): takes an object of state variables to update or a ' +
+      'function which returns an object of state variables.',
+  );
+  this.updater.enqueueSetState(this, partialState, callback, 'setState');
+};
+
+Component.prototype.forceUpdate = function(callback) {
+  this.updater.enqueueForceUpdate(this, callback, 'forceUpdate');
+};
+```
+
+构造函数 Component 中需要注意的两点分别是 refs 和 updater，前者会在下文中专门介绍，后者是组件中相当重要的一个属性，我们可以发现 setState 和 forceUpdate 都是调用了 updater 中的方法，但是 updater 是 react-dom 中的内容，我们会在之后的文章中学习到这部分的内容。
+
+另外 ReactNoopUpdateQueue 也有一个单独的文件，但是内部的代码看不看都无所谓，因为都是用于报警告的。
+
+接下来是 PureComponent 中的代码，其实这部分的代码基本与 Component 一致:
+
+```js
+function ComponentDummy() {}
+ComponentDummy.prototype = Component.prototype;
+
+/**
+ * Convenience component with default shallow equality check for sCU.
+ */
+function PureComponent(props, context, updater) {
+  this.props = props;
+  this.context = context;
+  // If a component has string refs, we will assign a different object later.
+  this.refs = emptyObject;
+  this.updater = updater || ReactNoopUpdateQueue;
+}
+
+const pureComponentPrototype = (PureComponent.prototype = new ComponentDummy());
+pureComponentPrototype.constructor = PureComponent;
+// Avoid an extra prototype jump for these methods.
+Object.assign(pureComponentPrototype, Component.prototype);
+pureComponentPrototype.isPureReactComponent = true;
+```
+
+PureComponent 继承自 Component，继承方法使用了很典型的寄生组合式。另外这两部分代码你可以发现每个组件都有一个 isXXXX 属性用来标志自身属于什么组件。
